@@ -1,4 +1,4 @@
-// main.js
+
 
 const fs = require('fs');
 
@@ -20,7 +20,7 @@ function baseToBigInt(str, base) {
     return result;
 }
 
-// The core logic to solve for the constant 'C' given a JSON file
+
 function solvePolynomial(filename) {
     try {
         // Step 1: Read and parse the JSON file
@@ -41,7 +41,7 @@ function solvePolynomial(filename) {
             }
         }
         
-        // We only need 'k' points for the calculation
+        
         const requiredPoints = points.slice(0, k);
 
         // Step 3: Calculate the secret 'C' using Lagrange Interpolation at x=0
@@ -73,4 +73,5 @@ function solvePolynomial(filename) {
 
 // Call the function for each test case file
 solvePolynomial('first_testcase.json');
+
 solvePolynomial('second_testcase.json');
